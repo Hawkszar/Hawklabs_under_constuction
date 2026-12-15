@@ -736,3 +736,17 @@ body {background:radial-gradient(ellipse at 70% 1%,rgba(34,96,132,.14),transpare
 .hl-team-ethos cite {display:block;margin-top:8px;color:var(--muted,#a8b4c5);font-style:normal;font-size:.85rem;}
 .hl-team-note {color:var(--muted,#a8b4c5);font-size:.78rem;line-height:1.6;margin:18px 0 0;}
 @media(max-width:760px){.hl-team-grid{grid-template-columns:1fr;gap:24px}.hl-team-card > img{max-height:none}.hl-team-card .caption .hl-team-role{min-height:0}.hl-team-ethos{padding:22px}}
+
+.lc-trailer {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-top: 1rem;
+  border-radius: 12px;
+  background: #081321;
+}
+.lc-classic { margin-top: 1.2rem; }
+.lc-classic summary { cursor: pointer; color: #ffc36a; padding: .65rem 0; }
+
+#game { scroll-margin-top: 80px; }
+.hl-hero-card img[width] { height: auto; }

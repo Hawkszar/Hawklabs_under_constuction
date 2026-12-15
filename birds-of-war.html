@@ -15,7 +15,7 @@
     href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@400;600;700;800&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=golden-horizon-1" />
 </head>
 <body>
   <header class="hl-topbar-wrap">
@@ -63,9 +63,9 @@
       <div class="hl-warfeed-inner">
         <span class="hl-warfeed-tag">BUILD Linux x86-64</span>
         <span class="hl-warfeed-text">
-          <strong>Lost Contact flight footage</strong> – Watch Commander Hawk take on the flying fortress.
+          <strong>Lost Contact in 3D</strong> — Watch the new 48-second trailer.
         </span>
-        <a class="hl-btn primary hl-warfeed-cta" href="https://youtu.be/Neox2KdepFM?si=veAXIGkG1eI2sr_r" target="_blank" rel="noopener">WATCH DEV FOOTAGE</a>
+        <a class="hl-btn primary hl-warfeed-cta" href="https://www.youtube.com/watch?v=11sNPskr0OM" target="_blank" rel="noopener">WATCH ON YOUTUBE</a>
         <a class="hl-btn hl-warfeed-cta" href="https://discord.gg/Pje6kHaK" target="_blank" rel="noopener">JOIN BRIEFING</a>
       </div>
     </section>
@@ -90,7 +90,7 @@
           </p>
 
           <div class="hl-hero-actions">
-            <a class="hl-btn primary" href="#game">Watch Gameplay</a>
+            <a class="hl-btn primary" href="#game">Watch Trailer</a>
             <a class="hl-btn" href="/lore/">Read the Lore</a>
             <a class="hl-btn" href="https://discord.gg/Pje6kHaK" target="_blank" rel="noopener">Join Discord</a>
             <a class="hl-btn" href="#contact">Get Build Drops</a>
@@ -100,6 +100,7 @@
         <aside class="hl-hero-card" aria-label="Lost Contact key visual">
           <img
             src="assets/lost_contact_compass_logo.png"
+            width="748" height="606"
             alt="Lost Contact compass logo"
             loading="eager"
           />
@@ -116,17 +117,22 @@
     <section class="hl-section hl-split" id="game">
       <div class="hl-copy-block">
         <div class="hl-section-head">
-          <p class="eyebrow">Playable first strike</p>
+          <p class="eyebrow">Golden Horizon · Development preview</p>
           <h2>Lost Contact</h2>
         </div>
-        <div>
-          <video controls playsinline preload="metadata" style="width:100%;height:auto" aria-label="Commander Hawk dodges volleys from the flying fortress in Lost Contact" src="assets/fortress-flight.mp4"></video>
-          <p>21 seconds of gameplay from an automated flight in the five-mission Linux build. Music and game effects only.</p>
-        </div>
         <p class="sub">
-          A vertical-scrolling air combat game built around speed, clean reads,
-          escalating Crow contact, and Commander Hawk's race back north.
+          Every northern outpost has gone silent. Fly with Commander Hawk over the treetops,
+          follow Pine River upstream and break through the Crow formations between you and home.
         </p>
+        <video class="lc-trailer" controls playsinline preload="none" poster="assets/lc-command.jpg"
+          aria-label="Lost Contact in 3D, development trailer" src="assets/lc-awakening.mp4">
+          <track kind="captions" srclang="en" label="English" src="assets/lc-awakening.vtt" />
+        </video>
+        <p>48 seconds · Includes scripted gameplay captured in Godot.</p>
+        <div class="hl-brand-actions">
+          <a class="hl-btn primary" href="https://www.youtube.com/watch?v=11sNPskr0OM" target="_blank" rel="noopener">Watch on YouTube</a>
+          <a class="hl-btn" href="#contact">Get Demo Access Updates</a>
+        </div>
 
         <div class="hl-status-panel">
           <div>
@@ -143,37 +149,14 @@
           </div>
         </div>
 
-        <div class="hl-mini-grid hl-feature-grid">
-          <article class="hl-card">
-            <div class="caption">
-              <strong>In Progress</strong><br />
-              VFX, sound, final graphics polish, tighter game flow, and level optimization.
-            </div>
-          </article>
-          <article class="hl-card">
-            <div class="caption">
-              <strong>Mission Brief</strong><br />
-              Hawk has lost contact with HQ. Unknown Crow forces stand between him and the North.
-            </div>
-          </article>
-          <article class="hl-card">
-            <div class="caption">
-              <strong>Gameplay Focus</strong><br />
-              Air-to-air combat, Crow wave pressure, boss encounters, and Adrenal Flush timing.
-            </div>
-          </article>
-          <article class="hl-card">
-            <div class="caption">
-              <strong>Spoiler Guard</strong><br />
-              The final encounter and what follows stay classified until players reach it.
-            </div>
-          </article>
-        </div>
-
-        <div class="hl-brand-actions">
-          <a class="hl-btn primary" href="https://youtu.be/Neox2KdepFM?si=veAXIGkG1eI2sr_r" target="_blank" rel="noopener">Watch Gameplay</a>
-          <a class="hl-btn" href="#contact">Get Demo Access Updates</a>
-        </div>
+        <p class="sub">Bank through gaps in the formation. When the sky fills with fire, use Focus to slow time and slip through.</p>
+        <details class="lc-classic">
+          <summary>Earlier footage · Flying fortress encounter (21s)</summary>
+          <video class="lc-trailer" controls playsinline preload="none" poster="assets/lc-fortress.jpg"
+            aria-label="Earlier automated fortress flight with music and game effects" src="assets/fortress-flight.mp4"></video>
+          <p>Automated flight from the earlier Linux build. Music and game effects only.</p>
+          <a href="https://youtu.be/Neox2KdepFM" target="_blank" rel="noopener">Watch the original HQ teaser</a>
+        </details>
       </div>
 
       <div class="hl-visual-stack">

@@ -750,3 +750,21 @@ body {background:radial-gradient(ellipse at 70% 1%,rgba(34,96,132,.14),transpare
 
 #game { scroll-margin-top: 80px; }
 .hl-hero-card img[width] { height: auto; }
+
+/* Inside HawkLabs: new project and research previews */
+#projects .hl-showcase .caption { min-height: 0; }
+#projects .hl-showcase > img { object-fit: contain; }
+.hl-research-visual {
+  height: 230px; padding: 16px; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 12px; text-align: center;
+  background: radial-gradient(ellipse at 50% 40%, rgba(47, 106, 140, .27), transparent 68%), #0b1017;
+  color: #fff3d3;
+}
+.hl-research-kicker { color: #a9c2d6; font-size: .68rem; font-weight: 700; letter-spacing: .14em; }
+.hl-research-visual > strong { font-size: clamp(1rem, 2vw, 1.3rem); letter-spacing: .12em; }
+.hl-research-orbit { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.hl-research-orbit span { display: grid; place-items: center; width: 70px; height: 70px; border: 1px solid #496d85; border-radius: 50%; color: #dbeaf5; font-size: .7rem; font-weight: 700; background: #121e2a; }
+.hl-research-orbit span:first-child { border-color: #ffc46c; color: #ffd08a; }
+.hl-showcase-research-heading { margin-top: 32px; }
+.hl-showcase-research-heading h3 { margin: 0; color: #f4f8ff; font-size: clamp(1.2rem, 2.2vw, 1.72rem); }
+.hl-cte-visual { background: radial-gradient(ellipse at 50% 40%, rgba(182,110,29,.17), transparent 68%), #0b1017; }
